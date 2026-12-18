@@ -80,7 +80,7 @@
     /* ПРИЛОЖЕНИЕ */
     #app {
       display: none;
-      padding-bottom: 130px;
+      padding-bottom: 90px;
       background: linear-gradient(180deg, var(--bg-mid) 0%, var(--bg-deep) 100%);
       min-height: 100vh;
     }
@@ -88,33 +88,31 @@
 
     /* БАННЕРЫ (ваши фото) */
     .banner-carousel {
-      display: flex; overflow-x: auto;
-      scroll-snap-type: x mandatory; gap: 12px;
-      padding: 12px 16px; scrollbar-width: none;
-    }
-    .banner-carousel {
   display: flex;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   gap: 12px;
-  padding: 12px 20px;          /* отступы по краям как на фото */
+  padding: 12px 16px;
   scrollbar-width: none;
 }
 .banner-carousel::-webkit-scrollbar { display: none; }
 
 .banner {
   position: relative;
-  min-width: 100%;             /* одна карточка = вся ширина */
-  aspect-ratio: 16 / 9;        /* пропорции как у баннера */
-  border-radius: 16px;
+  min-width: 92%;
+  height: 190px;
+  border-radius: 18px;
   overflow: hidden;
   scroll-snap-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background: #1a0a2e;
 }
 .banner img {
   width: 100%;
   height: 100%;
-  object-fit: cover;           /* заполняет рамку без белых полос */
+  object-fit: cover;
   display: block;
 }
     /* СЕКЦИИ */
